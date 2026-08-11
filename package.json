@@ -1,12 +1,12 @@
 {
   "name": "playwright-data-generator",
-  "version": "1.0.0",
-  "description": "Example of using Playwright with the Gerador-BR data generator",
+  "version": "1.0.1",
+  "description": "Example of using Playwright with the @box4dev/gerador-br data generator",
   "main": "index.js",
   "devDependencies": {
+    "@box4dev/gerador-br": "^2.0.1",
     "@playwright/test": "^1.59.1",
     "@types/node": "^24.9.1",
-    "gerador-br": "^1.2.4",
     "typescript": "^5.9.3"
   },
   "scripts": {

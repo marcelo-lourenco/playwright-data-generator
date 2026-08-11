@@ -1,9 +1,9 @@
 import { test, expect } from '@playwright/test';
-import { gerar } from 'gerador-br';
+import { gerar } from '@box4dev/gerador-br';
 
 test.describe('Gerador-BR Form Tests', () => {
   test.beforeEach(async ({ page }) => {
-    await page.goto('https://box4.dev/gerador-br/formulario-para-teste/');
+    await page.goto('https://box4.dev/pt-br/brasil/formulario-teste/');
   });
 
   test('should fill form with generated data without masks', async ({ page }) => {
@@ -96,7 +96,7 @@ test.describe('Gerador-BR Form Tests', () => {
 
     // Submit form
     await page.getByTestId('button-enviar').click();
-    
+
     // Wait for form submission
     await page.waitForTimeout(3000);
   });
